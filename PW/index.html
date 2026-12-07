@@ -1,183 +1,247 @@
-<!--Author: W3layouts
-Author URL: http://w3layouts.com
-License: Creative Commons Attribution 3.0 Unported
-License URL: http://creativecommons.org/licenses/by/3.0/
--->
-
 <!DOCTYPE html>
-<html lang="zxx">
-
+<html lang="en">
 <head>
-    <title>Ruolun Weng | Personal Website</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta charset="utf-8" />
-    <meta name="keywords" content="allen weng's personal website" />
-    <script>
-        addEventListener("load", function () {
-            setTimeout(hideURLbar, 0);
-        }, false);
-
-        function hideURLbar() {
-            window.scrollTo(0, 1);
-        }
-    </script>
-    <!-- Custom Theme files -->
-    <link href="css/bootstrap.css" type="text/css" rel="stylesheet" media="all">
-    <link href="css/style.css" type="text/css" rel="stylesheet" media="all">
-    <!-- nav -->
-    <link href="css/menufullpage.css" rel="stylesheet">
-    <!-- font-awesome icons -->
-    <link href="css/fontawesome-all.min.css" rel="stylesheet">
-    <!-- //Custom Theme files -->
-    <!-- online-fonts -->
-    <link href="//fonts.googleapis.com/css?family=Fira+Sans+Condensed:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i"
-        rel="stylesheet">
-    <!-- //online-fonts -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Allen Weng 翁若伦 — RIM · Sound Engineer · Developer</title>
+  <meta name="description" content="Allen Weng (翁若伦) — computer music designer (RIM), sound engineer and developer at LiSiLoG. Building SHCdyna and iMSSpiece.">
+  <meta property="og:title" content="Allen Weng 翁若伦">
+  <meta property="og:description" content="RIM · Sound Engineer · Developer — SHCdyna, iMSSpiece, Faust on mobile.">
+  <meta property="og:image" content="https://ruolunweng.github.io/PW/assets/me.webp">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://ruolunweng.github.io/PW/">
+  <link rel="icon" href="Favicon.ico">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="pw.css">
 </head>
-
 <body>
-    <!-- header -->
-    <header>
-        <!--nav -->
-        <a href="#menu" class="menu-link">
-            <span>toggle menu</span>
-        </a>
-        <nav id="menu" class="panel">
-            <ul>
-                <li>
-                    <a href="index.html" class="active">Home｜主页</a>
-                </li>
-                <li>
-                    <a href="about.html">About｜关于我</a>
-                </li>
-                <li>
-                    <a href="portfolio.html">Portofolio｜作品集</a>
-                </li>
-                <li>
-                    <a href="contact.html">contact｜联系我</a>
-                </li>
-            </ul>
-        </nav>
-        <!-- //nav -->
-        <!-- logo -->
-        <div class="logo_wthree">
-            <a href="index.html">
-                <i>AW</i>
-            </a>
+  <canvas id="wave" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a class="brand" href="./"><span class="dot"></span>allen.weng</a>
+    <nav aria-label="Main navigation">
+      <a href="./" aria-current="page">Home</a>
+      <a href="#building">Research</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="#lab">Web Lab</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="kicker mono">Computer music · Interactive systems</p>
+        <h1>Allen Weng <span class="zh">翁若伦</span></h1>
+        <p class="roles mono">
+          <span>RIM</span><span>Sound Engineer</span><span>Developer @ LiSiLoG</span>
+        </p>
+        <p class="lead">Real-time interactive music, sound &amp; visual installation, and tools that put Faust instruments in performers' hands.</p>
+        <div class="actions">
+          <a class="btn primary" href="#building">Explore research →</a>
+          <a class="btn" href="src/CV_fr.pdf" download>CV (FR)</a>
+          <a class="btn" href="src/CV_ch.pdf" download>简历 (中文)</a>
         </div>
-        <!-- //logo -->
-    </header>
-    <!-- //header -->
-    <!-- banner -->
-    <section class="slide-wrapper">
-        <!-- banner slide -->
-        <div class="agile_banner bgw">
-            <div class="layer">
-                <div class="container">
-                    <div class="banner_text_wthree">
-                        <div class="d-flex">
-                            <h1>welcome</h1> <br>
-                        </div>
-                        <div class="d-flex">
-                            <h1>终于等到你</h1>
-                        </div>
-                        <div id="text" class="banner_text_w3ls my-md-5 my-3"></div>
-                        <ul class="list-inline bnr_list_w3">
-                            <li class="list-inline-item">
-                                <a class="btn  text-white  scroll" href="portfolio.html">view my work｜我的作品集 </a>
-                            </li>
-                            <li class="list-inline-item">
-                                <a class="btn  text-white bg-dark scroll" href="contact.html">contact me｜联系我</a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
+      </div>
+      <figure class="portrait">
+        <img src="assets/me.webp" width="720" height="960" alt="Portrait of Allen Weng">
+      </figure>
     </section>
-    <!-- //banner-->
-    <!-- footer -->
-    <footer>
-        <div class="cpy-right text-center py-4">
-            <p class="text-white">© 2019 Allen Weng. All rights reserved.
-            </p>
+
+    <!-- ABOUT -->
+    <section id="about" class="block">
+      <h2 class="sec">About</h2>
+      <div class="about-grid">
+        <div class="card id-card">
+          <p class="mono label">profile</p>
+          <p><strong>Allen Weng 翁若伦</strong></p>
+          <p>RIM [Réalisateur en Informatique Musicale]</p>
+          <p>Sound engineer</p>
+          <p>@ Shanghai Conservatory of Music</p>
         </div>
-    </footer>
-    <!-- //footer -->
-    <!-- js -->
-    <script src="js/jquery-2.2.3.min.js"></script>
-    <!-- //js -->
-    <!-- few java snippets-->
-    <script src="js/strive.js"></script>
-    <!-- banner text animation -->
-       <script>
-        //text effect
+        <div class="prose">
+          <p>I work across interactive music theatre, sound and visual installations, and mobile instruments. I hold a master's degree in Music Technology from the Shanghai Conservatory of Music and a master's degree in Computer Music Design (RIM) from Université Jean Monnet in Saint-Étienne.</p>
+          <p lang="zh">计算机音乐工程师、声音艺术工程师。实践方向包括实时交互剧场、声音与视觉装置，以及用于艺术创作的移动应用。</p>
+          <a href="about.html">Full biography / 完整简介 →</a>
+        </div>
+      </div>
+    </section>
 
-        document.addEventListener('DOMContentLoaded', function (event) {
+    <!-- NOW BUILDING -->
+    <section id="building" class="block">
+      <h2 class="sec">Research</h2>
 
-            var dataText = [
-                "Hi there, I'm Allen Weng",
-                "An Artist",
-                "Music Technology Engineer",
-                "Cross-Media Designer",
-                "I have strong passion for Interactive Meida Creation",
-                "As well as in Installations, Expositions, etc",
-                "Looking forward to our Collision of Ideas!",
-                "哈咯, 我是翁若伦",
-                "声音艺术工作者",
-                "音乐科技工程师",
-                "跨媒体创意设计师",
-                "专注交互式新媒体创作及工程搭建",
-                "同时涉及声音装置，当代艺术展览策展",
-                "期待我们的合作，创意火花碰撞！"
-            ];
+      <div class="routes">
+        <a class="route mono" href="#shcdyna"><strong>SHCdyna</strong><span>Faust DSP → touch &amp; sensors → mobile instrument</span></a>
+        <a class="route mono" href="#imsspiece"><strong>iMSSpiece</strong><span>Camera → motion regions → cues &amp; sound</span></a>
+      </div>
 
-            // type one text in the typwriter
-            // keeps calling itself until the text is finished
-            function typeWriter(text, i, fnCallback) {
-                // chekc if text isn't finished yet
-                if (i < (text.length)) {
-                    // add next character to h1
-                    document.getElementById("text").innerHTML = text.substring(0, i + 1) +
-                        '<span aria-hidden="true" class="banner_text_w3ls"></span>';
+      <article class="project" id="shcdyna">
+        <div class="project-media">
+          <img src="assets/shcdyna-logo.webp" width="800" height="800" alt="SHCdyna — Smart Hand Computer logo" loading="lazy">
+          <div class="phones">
+            <img src="assets/shcdyna-knobs.webp" width="394" height="818" alt="SHCUI rotary controls on Android" loading="lazy">
+            <img src="assets/shcdyna-menu.webp" width="394" height="818" alt="SHCUI menus on Android" loading="lazy">
+          </div>
+        </div>
+        <div class="project-body">
+          <p class="mono label">LiSiLoG · Android · iOS · macOS · Windows</p>
+          <h3>SHCdyna <span class="sub">Smart Hand Computer</span></h3>
+          <p>Runs interactive Faust instruments on Android and iOS. A Faust DSP describes the sound, and SHCUI metadata defines the touch interface — sliders, buttons, XY pads, motion sensors, microphone, soundfiles and OSC. Built for musical performance, instrument design, teaching and workshops.</p>
+          <ul class="feats">
+            <li><b>SHCUI</b> — tabbed layouts in percentage coordinates: knobs, menus, radios, XY pads, LED &amp; numeric meters, cue actions</li>
+            <li><b>.FaustPiece</b> — package DSP, soundfiles and libraries; manage sets with <code>.FaustPieceCollection</code></li>
+            <li><b>Runtimes</b> — Interpreter/MIR by default, verified Wasmtime AOT on Android</li>
+            <li><b>OSC</b> — short paths via <code>[osc:/gain]</code> metadata, bidirectional mapping</li>
+            <li><b>Desktop Companion</b> — author, package, transfer and deploy Pieces</li>
+          </ul>
+          <div class="chips mono"><span>Faust</span><span>Android</span><span>iOS</span><span>Wasmtime</span><span>OSC</span></div>
+          <div class="actions">
+            <a class="btn primary" href="https://github.com/RuolunWeng/SHCdyna" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="https://apps.apple.com/app/shcdyna/id6504476288" target="_blank" rel="noopener">App Store</a>
+            <a class="btn" href="https://github.com/RuolunWeng/SHCdyna/releases" target="_blank" rel="noopener">Android / Desktop releases</a>
+            <a class="btn" href="https://github.com/RuolunWeng/SHCdyna/wiki" target="_blank" rel="noopener">Docs · EN / 中文 / FR</a>
+          </div>
+        </div>
+      </article>
 
-                    // wait for a while and call this function again for next character
-                    setTimeout(function () {
-                        typeWriter(text, i + 1, fnCallback)
-                    }, 50);
-                }
-                // text finished, call callback if there is a callback function
-                else if (typeof fnCallback == 'function') {
-                    // call callback after timeout
-                    setTimeout(fnCallback, 1000);
-                }
-            }
-            // start a typewriter animation for a text in the dataText array
-            function StartTextAnimation(i) {
-                // check if dataText[i] exists
-                if (i < dataText.length) {
-                    // text exists! start typewriter animation
-                    typeWriter(dataText[i], 0, function () {
-                        // after callback (and whole text has been animated), start next text
-                        StartTextAnimation(i + 1);
-                    });
-                } else {
-                  StartTextAnimation(0);
-                }
-            }
-            // start the text animation
-            StartTextAnimation(0);
-        });
-    </script>
+      <article class="project reverse" id="imsspiece">
+        <div class="project-media">
+          <img src="assets/imsspiece-info.webp" width="1600" height="1200" alt="iMSS — interactive Motion Sound System" loading="lazy">
+        </div>
+        <div class="project-body">
+          <p class="mono label">LiSiLoG · iPad · macOS · Windows</p>
+          <h3>iMSSpiece <span class="sub">interactive Motion Sound System</span></h3>
+          <p>An interactive motion-and-sound environment combining instrumental scenography, real-time Faust sound processing and OpenCV image analysis. Camera movement is analysed inside editable regions (Mask Motion) and mapped to cues, sound players and Faust parameters in real time.</p>
+          <ul class="feats">
+            <li><b>Mask Motion</b> — 4 editable Regions: rotated rectangle, ellipse, circle or custom drawing</li>
+            <li><b>Cue system</b> — precise triggers, countdowns, above/below motion thresholds</li>
+            <li><b>Players</b> — up to 16 Players, 40 audio parts, harmonization, looping, motion mapping</li>
+            <li><b>.imsspiece</b> — one portable package across iPad, macOS and Windows, with revision-safe import</li>
+            <li><b>Input</b> — iPad camera, webcam, Kinect v1 / v2 on desktop</li>
+          </ul>
+          <div class="chips mono"><span>Faust</span><span>OpenCV</span><span>iPadOS</span><span>macOS</span><span>Windows</span><span>Kinect</span></div>
+          <p class="credits">Conception: Christophe Lebreton · Software: C. Lebreton &amp; Allen Weng · Pedagogy: Jean Geoffroy</p>
+          <div class="actions">
+            <a class="btn primary" href="https://github.com/RuolunWeng/iMSSpiece" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="https://github.com/RuolunWeng/iMSSpiece/releases" target="_blank" rel="noopener">Releases</a>
+          </div>
+        </div>
+      </article>
+    </section>
 
-    <!-- //banner text animation -->
-    <!-- nav -->
-    <script src="js/menuFullpage.min.js"></script>
-    <!-- //nav -->
-    <!-- smooth scroll -->
-    <script src="js/SmoothScroll.min.js "></script>
-    <!-- Bootstrap Core JavaScript -->
-    <script src="js/bootstrap.js"></script>
+    <!-- WORKS -->
+    <section id="works" class="block">
+      <h2 class="sec">Selected Works</h2>
+      <div class="archive-grid">
+        <article class="card"><img src="src/vr.jpg" alt="Virtual Rhizome performance" loading="lazy"><h3>Virtual Rhizome / Smart Hand Computer</h3><p>Two smartphones become one performer’s gesture controlled instrument. Premiered at the 2018 music biennale in Lyon.</p></article>
+        <article class="card"><img src="src/lws1.jpeg" alt="Light Wall System" loading="lazy"><h3>Light Wall System / Le Corps Instrument</h3><p>A performance system for playing sounds through movement in a field of light.</p></article>
+        <article class="card"><img src="src/audioguide3.jpg" alt="AudioGuide project" loading="lazy"><h3>AudioGuide</h3><p>A sound map designed with Christophe Lebreton for blind visitors, in collaboration with GRAME and Maison des Aveugles de Lyon.</p></article>
+        <article class="card"><img src="src/cage1.jpeg" alt="CAGE installation" loading="lazy"><h3>CAGE / 笼中对</h3><p>Installation series documented in the bilingual portfolio.</p></article>
+      </div>
+      <p class="actions"><a class="btn primary" href="portfolio.html">Full portfolio / 完整作品集 →</a></p>
+      <ol class="timeline">
+
+        <li class="work">
+          <p class="when mono">2018.07 · Mainz, Germany</p>
+          <h3>IFC 2018</h3>
+          <p>1st International FAUST Conference<br>Paper “faust2smartphone — A generator for musical mobile applications”</p>
+          <div class="actions"><a class="btn sm" href="https://faust.grame.fr/community/ifc/index.html" target="_blank" rel="noopener">Learn more</a></div>
+        </li>
+
+        <li class="work">
+          <p class="when mono">2017 – 2018 · St-Etienne · Shanghai · Daegu</p>
+          <h3>Pivoine</h3>
+          <p>Participatory performance for pipa, electronic music and smartphones of public.<br>Conception &amp; RIM: WENG Ruolun · Composition: LIU Jia &amp; Michele SAMAROTTO · Pipa: LIU Jia</p>
+          <ul class="sub-events mono">
+            <li>2017.3 St-Etienne, France — premiere</li>
+            <li>2017.10 Shanghai, China — Shanghai International Festival of Arts · RAW</li>
+            <li>2018.08 Daegu, Korea — International Computer Music Conference</li>
+          </ul>
+          <div class="media-grid">
+            <div class="embed" role="button" tabindex="0" data-src="https://player.vimeo.com/video/206613185" data-label="Pivoine · St-Etienne 2017 (Vimeo)" aria-label="Play Pivoine · St-Etienne 2017 (Vimeo)"></div>
+            <div class="embed" role="button" tabindex="0" data-src="https://www.youtube-nocookie.com/embed/Rm1ZbMR32KI" data-label="Pivoine · Shanghai 2017 (YouTube)" aria-label="Play Pivoine · Shanghai 2017 (YouTube)"></div>
+          </div>
+          <div class="actions"><a class="btn sm" href="../sfPivoine/" target="_blank" rel="noopener">Project site</a></div>
+        </li>
+
+        <li class="work">
+          <p class="when mono">2015.08 · Shanghai, China</p>
+          <h3>Esonic3</h3>
+          <p>Esonic3 — Performance 3D, created by Shanghai Conservatory of Music. Since 2013, I start to participate in project 3D “Esonic3”, this is a performance in museum, with 130 loudspeakers. We developed platform for composer and actors in that “musical theater”.</p>
+          <div class="media-grid">
+            <img src="assets/esonic3.webp" width="1200" height="1600" alt="Esonic3 performance" loading="lazy">
+            <video controls preload="metadata" playsinline><source src="src/esonic3.mp4" type="video/mp4"></video>
+          </div>
+        </li>
+
+        <li class="work">
+          <p class="when mono">From 2011 · Shanghai, China</p>
+          <h3>EMW — Electronic Music Week</h3>
+          <p>EMW (Electronic Music Week), hold by Shanghai Conservatory of Music. Since 2011, I start to participate in EMW festival, work as assistant and RIM to work with chinese composers and foreign experts.</p>
+          <div class="media-grid">
+            <video controls preload="metadata" playsinline><source src="https://ruolunweng.github.io/CV/src/phone.mp4" type="video/mp4"></video>
+          </div>
+          <div class="actions">
+            <a class="btn sm" href="../CV/src/emw.pdf" target="_blank">EMW (PDF)</a>
+            <a class="btn sm" href="../CV/src/phone.pdf" target="_blank">Phone piece (PDF)</a>
+          </div>
+        </li>
+
+        <li class="work">
+          <p class="when mono">2014.11 · Nice, France</p>
+          <h3>MANCA 2014</h3>
+          <p>Since 2012, during master course of Francois Paris in Shanghai Conservatory of Music, I worked as a technical assistant and RIM. I realized three concerts in this project and independently completed more than 20 pieces of interactive music patches. In 2014, we presented a concert in festival Manca.</p>
+          <div class="actions"><a class="btn sm" href="src/manca.pdf" target="_blank">MANCA (PDF)</a></div>
+        </li>
+
+        <li class="work">
+          <p class="when mono">2012.09 · Ljubljana, Slovenia</p>
+          <h3>ICMC 2012</h3>
+          <p>ICMC (International Computer Music Conference). Poster presentation of paper written by the team of Department of Music Technology in Conservatory of Music of Shanghai, demo of system of sensor creatif “WISP”.</p>
+          <div class="media-grid"><img src="assets/icmc2012-poster.webp" width="1200" height="1600" alt="ICMC 2012 poster" loading="lazy"></div>
+        </li>
+
+        <li class="work">
+          <p class="when mono">2012.07 – 09 · Lyon, France</p>
+          <h3>EXPERIMENTA 2012</h3>
+          <p>Residence in GRAME, work for the presentation “INScore-Line9”. EXPERIMENTA is a technical festival where GRAME presents their production and research. “INScore-Line9” is a demo which illustrates how musical augmented score implemented in electronic performance.</p>
+          <div class="media-grid"><video controls preload="metadata" playsinline><source src="src/inscore.mov"></video></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- WEB LAB -->
+    <section id="lab" class="block">
+      <h2 class="sec">Web Lab</h2>
+      <p class="muted">Browser tools and experiments hosted on this site.</p>
+      <div class="lab-grid">
+        <a class="card lab" href="../faustide/"><span class="mono label">tool</span><b>Faust IDE</b><span>Write, compile and run Faust DSP in the browser</span></a>
+        <a class="card lab" href="../faustplayground/"><span class="mono label">tool</span><b>Faust Playground</b><span>Patch Faust modules together visually</span></a>
+        <a class="card lab" href="../MetaBird/"><span class="mono label">instrument</span><b>MetaBird</b><span>Faust WebAssembly instrument (PWA)</span></a>
+        <a class="card lab" href="../sfPivoine/"><span class="mono label">piece</span><b>Pivoine</b><span>Participatory smartphone performance</span></a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="block contact">
+      <h2 class="sec">Contact</h2>
+      <a class="mail" href="mailto:allen@lisilog.com">allen@lisilog.com</a>
+      <p><a href="mailto:allen1991shcm@gmail.com">allen1991shcm@gmail.com</a> · <a href="contact.html">Contact page / 联系方式</a></p>
+      <div class="actions">
+        <a class="btn" href="https://github.com/RuolunWeng" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.lisilog.com/en/" target="_blank" rel="noopener">LiSiLoG</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot mono">© <span id="y"></span> Allen Weng 翁若伦 · <a href="original.html">previous version</a></footer>
+
+  <script src="pw.js" defer></script>
 </body>
-
 </html>
